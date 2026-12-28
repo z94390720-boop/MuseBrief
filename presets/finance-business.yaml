@@ -1,0 +1,63 @@
+site_title: MuseBrief · 商业财经
+short_name: 财经简报
+timezone: Asia/Shanghai
+timezone_label: 北京时间
+language: zh_bilingual
+lookback_hours: 48
+dedup_days: 14
+max_candidates: 45
+expose_profile_in_muse: false
+reader_profile: ""
+
+ai:
+  base_url: https://api.deepseek.com
+  model: deepseek-chat
+
+sections:
+  - id: market
+    title: 全球市场与汇率
+    emoji: "📈"
+    max_items: 8
+    ai_hint: 重点概括股指、债券、大宗商品、汇率及央行政策变动，保留关键数字与百分比。
+    sources:
+      - type: market
+        symbols: [SP500, NASDAQ, DJI, HSI, SSE, CSI300, GOLD, OIL, BTC, ETH]
+        fx: [CNY, EUR, HKD, JPY, GBP]
+      - type: keywords
+        when: 2d
+        per_query: 10
+        queries:
+          - 美股 A股 港股 黄金 油价
+          - Federal Reserve interest rate bond yield inflation
+
+  - id: business
+    title: 商业与公司动态
+    emoji: "💼"
+    max_items: 10
+    ai_hint: 优先大型企业财报、并购重组、战略调整与产业供应链变化。
+    sources:
+      - type: rss
+        name: BBC Business
+        url: https://feeds.bbci.co.uk/news/business/rss.xml
+      - type: keywords
+        when: 2d
+        per_query: 10
+        queries:
+          - 财报 并购 IPO 融资 商业
+          - earnings acquisition IPO startup funding
+
+  - id: world
+    title: 宏观与地缘政治
+    emoji: "🌍"
+    max_items: 8
+    ai_hint: 关注影响贸易、能源、汇率与全球市场的重大国际事件。
+    sources:
+      - type: rss
+        name: BBC World
+        url: https://feeds.bbci.co.uk/news/world/rss.xml
+      - type: rss
+        name: New York Times
+        url: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+      - type: rss
+        name: Al Jazeera
+        url: https://www.aljazeera.com/xml/rss/all.xml

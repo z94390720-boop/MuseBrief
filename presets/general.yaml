@@ -1,0 +1,109 @@
+site_title: MuseBrief 每日简报
+short_name: 简报
+timezone: Asia/Shanghai
+timezone_label: 北京时间
+language: zh_bilingual
+lookback_hours: 48
+dedup_days: 14
+max_candidates: 45
+expose_profile_in_muse: false
+reader_profile: ""
+
+ai:
+  base_url: https://api.deepseek.com
+  model: deepseek-chat
+
+sections:
+  - id: world
+    title: 全球要闻
+    emoji: "🌍"
+    max_items: 8
+    ai_hint: 挑选全球最重要的政治、经济、社会与科技大事，同一事件只保留一条。
+    sources:
+      - type: rss
+        name: BBC World
+        url: https://feeds.bbci.co.uk/news/world/rss.xml
+      - type: rss
+        name: New York Times
+        url: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+      - type: rss
+        name: NPR
+        url: https://feeds.npr.org/1004/rss.xml
+      - type: rss
+        name: Al Jazeera
+        url: https://www.aljazeera.com/xml/rss/all.xml
+
+  - id: tech
+    title: AI 与科技数码
+    emoji: "🤖"
+    max_items: 10
+    ai_hint: 优先 AI 大模型、实用科技新品、行业重要动态和深度观点，过滤软文。
+    sources:
+      - type: hackernews
+        min_points: 180
+        limit: 35
+      - type: rss
+        name: TechCrunch
+        url: https://techcrunch.com/feed/
+      - type: rss
+        name: The Verge AI
+        url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+        lookback_hours: 96
+      - type: rss
+        name: IT之家
+        url: https://www.ithome.com/rss/
+        lookback_hours: 24
+      - type: rss
+        name: 少数派
+        url: https://sspai.com/feed
+        lookback_hours: 72
+
+  - id: market
+    title: 金融市场与汇率
+    emoji: "📈"
+    max_items: 6
+    ai_hint: 总结全球主要股市、黄金、加密资产与宏观经济动态，写出关键数据与涨跌幅。
+    sources:
+      - type: market
+        symbols: [SP500, NASDAQ, HSI, SSE, GOLD, BTC]
+        fx: [CNY, EUR, HKD, JPY]
+      - type: rss
+        name: BBC Business
+        url: https://feeds.bbci.co.uk/news/business/rss.xml
+      - type: keywords
+        when: 2d
+        per_query: 8
+        queries:
+          - 宏观经济 美联储 汇率 黄金
+          - stock market Federal Reserve inflation
+
+  - id: culture
+    title: 影视、游戏与文化
+    emoji: "🎬"
+    max_items: 6
+    ai_hint: 精选值得关注的新片、热门剧集、游戏新作、音乐与文化热点。
+    sources:
+      - type: keywords
+        when: 2d
+        per_query: 8
+        queries:
+          - 电影 剧集 票房 音乐
+          - 新游 发售 Steam 游戏
+          - movie release streaming video game
+
+  - id: life
+    title: 健康、职场与生活
+    emoji: "🌱"
+    max_items: 6
+    ai_hint: 挑选实用可信的健康科普、职场趋势与生活消费资讯，剔除焦虑营销。
+    sources:
+      - type: rss
+        name: BBC Health
+        url: https://feeds.bbci.co.uk/news/health/rss.xml
+        lookback_hours: 72
+      - type: keywords
+        when: 3d
+        per_query: 8
+        queries:
+          - 健康 科普 睡眠 营养
+          - 职场 就业 趋势 报告

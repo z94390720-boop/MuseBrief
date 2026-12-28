@@ -1,0 +1,75 @@
+site_title: MuseBrief · 体育与文娱
+short_name: 文体简报
+timezone: Asia/Shanghai
+timezone_label: 北京时间
+language: zh_bilingual
+lookback_hours: 48
+dedup_days: 14
+max_candidates: 45
+expose_profile_in_muse: false
+reader_profile: ""
+
+ai:
+  base_url: https://api.deepseek.com
+  model: deepseek-chat
+
+sections:
+  - id: nba
+    title: NBA 赛场速递
+    emoji: "🏀"
+    max_items: 8
+    ai_hint: 汇总重要比赛结果、球星数据、交易流言、伤病与联盟大事。
+    sources:
+      - type: espn_sports
+        league: nba
+      - type: rss
+        name: CBS Sports NBA
+        url: https://www.cbssports.com/rss/headlines/nba/
+      - type: rss
+        name: Yahoo Sports NBA
+        url: https://sports.yahoo.com/nba/rss/
+
+  - id: soccer
+    title: 足球（英超 / 欧冠 / 西甲）
+    emoji: "⚽"
+    max_items: 8
+    ai_hint: 汇总焦点击杀、积分榜变化、伤病与转会窗动态。
+    sources:
+      - type: espn_sports
+        league: epl
+      - type: espn_sports
+        league: ucl
+      - type: espn_sports
+        league: laliga
+      - type: keywords
+        when: 2d
+        per_query: 10
+        queries:
+          - 英超 欧冠 西甲 足球
+          - Premier League Champions League La Liga
+
+  - id: culture
+    title: 影视与流行文化
+    emoji: "🎬"
+    max_items: 8
+    ai_hint: 精选高口碑新片、热门剧集、音乐发布与文化大事件。
+    sources:
+      - type: keywords
+        when: 2d
+        per_query: 10
+        queries:
+          - 电影 剧集 票房 音乐 综艺
+          - movie release streaming music festival
+
+  - id: gaming
+    title: 游戏与动漫
+    emoji: "🎮"
+    max_items: 6
+    ai_hint: 聚焦新游发售、重要更新、口碑评测与动漫/电竞热点。
+    sources:
+      - type: keywords
+        when: 2d
+        per_query: 10
+        queries:
+          - 游戏 新游 Steam PlayStation 任天堂 动漫
+          - video game release Nintendo PlayStation Steam

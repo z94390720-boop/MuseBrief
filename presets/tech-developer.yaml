@@ -1,0 +1,82 @@
+site_title: MuseBrief · 科技与开发者
+short_name: 科技简报
+timezone: Asia/Shanghai
+timezone_label: 北京时间
+language: zh_bilingual
+lookback_hours: 48
+dedup_days: 14
+max_candidates: 45
+expose_profile_in_muse: false
+reader_profile: ""
+
+ai:
+  base_url: https://api.deepseek.com
+  model: deepseek-chat
+
+sections:
+  - id: tech
+    title: AI 与前沿科技
+    emoji: "🤖"
+    max_items: 10
+    ai_hint: 优先 AI 模型发布、开发者工具、芯片与开源生态动态，过滤营销软文。
+    sources:
+      - type: hackernews
+        min_points: 180
+        limit: 40
+      - type: rss
+        name: TechCrunch
+        url: https://techcrunch.com/feed/
+      - type: rss
+        name: The Verge AI
+        url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+        lookback_hours: 96
+      - type: rss
+        name: MIT Technology Review
+        url: https://www.technologyreview.com/feed/
+        lookback_hours: 96
+      - type: rss
+        name: IT之家
+        url: https://www.ithome.com/rss/
+        lookback_hours: 24
+
+  - id: github
+    title: GitHub 热门项目
+    emoji: "⭐"
+    max_items: 10
+    ai_hint: 用一句话说明项目解决什么问题、技术亮点以及为什么最近受到关注。
+    sources:
+      - type: github_trending
+        since: daily
+        limit: 30
+
+  - id: dev
+    title: 工程实践与社区热帖
+    emoji: "💻"
+    max_items: 8
+    ai_hint: 筛选有技术深度或实用价值的工程文章、架构经验与开发者效率工具。
+    sources:
+      - type: rss
+        name: V2EX
+        url: https://www.v2ex.com/index.xml
+        lookback_hours: 48
+      - type: rss
+        name: 少数派
+        url: https://sspai.com/feed
+        lookback_hours: 72
+      - type: rss
+        name: IEEE Spectrum
+        url: https://spectrum.ieee.org/feeds/feed.rss
+        lookback_hours: 168
+
+  - id: papers
+    title: AI 热门论文
+    emoji: "📄"
+    max_items: 8
+    lookback_hours: 120
+    ai_hint: 优先社区点赞高、工程落地性强的研究工作，用通俗语言说明核心贡献。
+    sources:
+      - type: hf_papers
+        limit: 30
+      - type: arxiv
+        categories: [cs.AI, cs.LG, cs.SE, cs.CL]
+        limit: 40

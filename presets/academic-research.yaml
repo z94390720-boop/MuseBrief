@@ -1,0 +1,73 @@
+site_title: MuseBrief · 学术科研
+short_name: 科研简报
+timezone: Asia/Shanghai
+timezone_label: 北京时间
+language: zh_bilingual
+lookback_hours: 96
+dedup_days: 14
+max_candidates: 45
+expose_profile_in_muse: false
+reader_profile: ""
+
+ai:
+  base_url: https://api.deepseek.com
+  model: deepseek-chat
+
+sections:
+  - id: hf
+    title: 每日热门 AI 论文
+    emoji: "🔥"
+    max_items: 10
+    lookback_hours: 120
+    ai_hint: 挑选高热度、方法创新或基准表现突出的论文，简述研究问题、方法与实验结论。
+    sources:
+      - type: hf_papers
+        limit: 35
+
+  - id: arxiv_cs
+    title: arXiv 计算机与交叉学科
+    emoji: "📄"
+    max_items: 10
+    lookback_hours: 120
+    ai_hint: 用通俗中文概括核心贡献与适用场景，避免空泛形容词。
+    sources:
+      - type: arxiv
+        categories: [cs.AI, cs.LG, cs.CL, cs.CV, stat.ML]
+        limit: 50
+
+  - id: science
+    title: 科学动态与研究工具
+    emoji: "🔬"
+    max_items: 8
+    ai_hint: 关注重大科学突破、开源科研工具与学术政策变化。
+    sources:
+      - type: rss
+        name: MIT Technology Review
+        url: https://www.technologyreview.com/feed/
+        lookback_hours: 120
+      - type: rss
+        name: IEEE Spectrum
+        url: https://spectrum.ieee.org/feeds/feed.rss
+        lookback_hours: 168
+      - type: rss
+        name: BBC Science
+        url: https://feeds.bbci.co.uk/news/science_and_environment/rss.xml
+        lookback_hours: 96
+
+  - id: edu
+    title: 科研资助与高校动态
+    emoji: "🎓"
+    max_items: 6
+    lookback_hours: 120
+    ai_hint: 突出奖学金、博士/博士后岗位、申请截止日期与签证/交流政策变化。
+    sources:
+      - type: rss
+        name: ICEF Monitor
+        url: https://monitor.icef.com/feed/
+        lookback_hours: 168
+      - type: keywords
+        when: 5d
+        per_query: 8
+        queries:
+          - fellowship scholarship PhD admission deadline
+          - 高校 奖学金 科研 基金 招生
