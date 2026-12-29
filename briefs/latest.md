@@ -1,93 +1,93 @@
-# 📰 MuseBrief 每日简报 · 2026-12-28 晚报
+# 📰 MuseBrief 每日简报 · 2026-12-29 早报
 
-> 生成时间：2026-12-28 20:43（北京时间） · AI 总结：关
+> 生成时间：2026-12-29 12:59（北京时间） · AI 总结：关
 
 ## 🌍 全球要闻
 
-1. **Why has the US struck Cuba and what do we know so far?** —— Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
-   - 链接（BBC World · 12-28 20:28）<https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss>
-2. **Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba** —— The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.
-   - 链接（New York Times · 12-28 20:36）<https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military>
-3. **U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers** —— President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.
-   - 链接（NPR · 12-28 20:24）<https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel>
-4. **Israeli attacks on Gaza kill one person as hospital generators fail** —— Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.
-   - 链接（Al Jazeera · 12-28 19:53）<https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss>
-5. **'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions** —— Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.
-   - 链接（BBC World · 12-28 20:07）<https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss>
-6. **Cuba Strike Is Trump’s Latest Western Hemisphere Power Play** —— The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.
-   - 链接（New York Times · 12-28 20:35）<https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html>
-7. **Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'** —— Trump said the U.S. struck the military facility in Havana to "eliminate its offensive drone and missile program." Cuba's President says it seeks to avoid military escalation, but vowed to defend it.
-   - 链接（NPR · 12-28 16:20）<https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike>
-8. **World reacts to US military attack on Cuba** —— US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.
-   - 链接（Al Jazeera · 12-28 19:43）<https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss>
+1. **How Canada is turning its cultural hits into a soft power play** —— From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.
+   - 链接（BBC World · 12-29 08:08）<https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss>
+2. **At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana** —— Two planes were especially close to the Cuban capital, according to the data.
+   - 链接（New York Times · 12-29 11:03）<https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html>
+3. **How Berlin is trying to get ahead of New Year's Eve fireworks accidents** —— New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.
+   - 链接（NPR · 12-29 08:44）<https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents>
+4. **UK watchdog warns consumers against sharing bank logins with AI agents** —— The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.
+   - 链接（Al Jazeera · 12-29 11:57）<https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss>
+5. **Hasina's foiled homecoming tests India's gamble on Bangladesh** —— Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
+   - 链接（BBC World · 12-29 08:02）<https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss>
+6. **What Is the Guantánamo Bay Base in Cuba?** —— The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.
+   - 链接（New York Times · 12-29 09:21）<https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html>
+7. **Cubans in Florida rejoice, see glimmer of hope in US strike** —— Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.
+   - 链接（NPR · 12-29 07:12）<https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike>
+8. **At least two dead, several missing in western Germany building collapse** —— Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.
+   - 链接（Al Jazeera · 12-29 11:20）<https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss>
 
 ## 🤖 AI 与科技数码
 
-1. **Anthropic engineer confirms putting a trojan in Claude Desktop** —— 1727 points · 483 comments
-   - 链接（Hacker News · 12-28 10:32）<https://twitter.com/addyosmani/status/2137276318526148657>
-2. **Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’** —— A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
-   - 链接（TechCrunch · 12-28 06:15）<https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/>
-3. **The year AI broke our faith in the written world** —— AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]
-   - 链接（The Verge AI · 12-28 20:30）<https://www.theverge.com/tech/1062023/pangram-ai-writing-2026>
-4. **深光发布中画幅镜头 AF 55mm F2.0：富士 GFX 卡口，预售 1980 元** —— IT之家 12 月 28 日消息，深光影像今日发布中画幅镜头 AF 55mm F2.0 GFX，现已开始预售， 预售到手价 1980 元 。 这是深光 Horizon（地平线）系列面向富士中画幅系统推出的首款自动对焦镜头，等效全画幅约 45mm 视角；镜身采用全金属材质，重量约 393g，滤镜口径 58mm，最近对焦距离 0.55m，搭载 STM 步进对焦马达，采用 8 组 10 片镜片设计。 IT之家附这款产品主要参数： 京东 SGIMAGE 深光 AF55mm F2 中画幅 券后 1980 元 领 500 元券
-   - 链接（IT之家 · 12-28 20:20）<https://www.ithome.com/1/048/762.htm>
-5. **派评 | 近期值得关注的 App** —— >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文
-   - 链接（少数派 · 12-28 18:03）<https://sspai.com/post/121804>
-6. **Pulling up the ladder, locking down the future** —— 1531 points · 635 comments
-   - 链接（Hacker News · 12-27 23:02）<https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/>
-7. **Tired of doomscrolling? Try these apps instead** —— It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.
-   - 链接（TechCrunch · 12-28 06:00）<https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/>
-8. **The AI race to where?** —— Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]
-   - 链接（The Verge AI · 12-28 20:00）<https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win>
-9. **大疆 Osmo Nano 2 旗舰穿戴相机开启预约，提供六款配色** —— IT之家 12 月 28 日消息，大疆 Osmo Nano 2 今日开启预约，定位“旗舰穿戴相机”，提供多达六款配色。 截至IT之家发文，大疆官方暂未公布新品的配置和价格信息。官方海报显示， 新品将于 2027 年 1 月 7 日 19:00 发布 ，感兴趣的朋友可以关注IT之家后续报道。
-   - 链接（IT之家 · 12-28 20:20）<https://www.ithome.com/1/048/761.htm>
-10. **教育的新目标，绝不是换套题来做** —— 去感受另一种教育，去成就另一种人。 查看全文
-   - 链接（少数派 · 12-28 14:14）<https://sspai.com/post/121710>
+1. **Anthropic is stealing researchers' work and banning their accounts?** —— 1921 points · 561 comments
+   - 链接（Hacker News · 12-28 20:36）<https://twitter.com/centendwiz/status/2137249654743941211>
+2. **AI’s gift to workers in 2027 could be more security holes to patch** —— AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.
+   - 链接（TechCrunch · 12-29 06:30）<https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/>
+3. **Trump refuses to sign tougher AI export control bill — but will let it become law** —— President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is "misguided" and will do "serious damage to our relationship with China." […]
+   - 链接（The Verge AI · 12-28 23:13）<https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act>
+4. **华为 nova 17 手机开启预订：4 种配色，可选 12GB 内存 +256GB 或 512GB 存储** —— IT之家 12 月 29 日消息，华为 nova 17 手机于今天（29 日）12:08 正式开启预订，目前新机已上线华为商城，商品信息显示，该机的四款配色为 幻彩蓝、幻彩粉、幻夜黑、幻彩白 ，暂时提供 12+256GB、12+512GB 两种配置，不过价格及详细参数信息未公布。 据IT之家了解，新机已定档 2027 年 1 月 5 日 14:30 发布。 此前爆料显示，华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器， 而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器 。 根据 @数码闲聊站 披露的信息，nova 17 超能版和标准版将采用常规比例，并配备“万级（毫安时）大电池”，大内存给了 8GB+512GB；阔直板顶配给到了 12GB+1TB，7000mAh+66W+50W，2 亿红枫三摄，50Mp 3.7X 潜望长焦，6.68mm/199g，“K9 芯刀法很精准，…
+   - 链接（IT之家 · 12-29 12:39）<https://www.ithome.com/1/049/010.htm>
+5. **App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你** —— 我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文
+   - 链接（少数派 · 12-29 10:39）<https://sspai.com/post/120982>
+6. **Time to DeClaude** —— 1436 points · 322 comments
+   - 链接（Hacker News · 12-29 04:36）<https://de-claude.net/>
+7. **Can a word-guessing game keep AI under control?** —— Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
+   - 链接（TechCrunch · 12-29 05:27）<https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/>
+8. **I’m ready to hand my inbox over to AI** —— I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]
+   - 链接（The Verge AI · 12-28 21:00）<https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents>
+9. **腾讯 AI 原生语音助手 Chatterfly 鸿蒙版上线，登陆华为应用市场** —— IT之家 12 月 29 日消息，HarmonyOS 开发者今天在微博宣布， 腾讯 AI 原生语音助手 Chatterfly 鸿蒙版现已登陆华为应用市场 ，这款应用已在此前推出 Windows、macOS、Android 和 iOS 版本。 作为参考，Chatterfly 由腾讯开发，它除了能将语音变成文字外，还能理解上下文，识别不同的意图和场景，以及听懂用户的需求，帮用户执行任务。 IT之家附 Chatterfly 核心亮点如下： 语音输入：翻译模式支持一键唤起，将语音直接翻译为指定语言，让交流如母语般自然。 实时翻译：联网问答、文本创作、信息提炼…… 只需按下快捷键，说话就能下达指令让 Chatterfly 直接输出结果。 AI 指令：联网问答、文本创作、信息提炼…… 只需按下快捷键，说话就能下达指令，让 Chatterfly 直接输出结果。 表达 Skills：工作汇报、会议纪要、AI 提示词、营销文案…… 启用 Skil…
+   - 链接（IT之家 · 12-29 12:32）<https://www.ithome.com/1/049/009.htm>
+10. **派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等** —— 少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文
+   - 链接（少数派 · 12-29 08:26）<https://sspai.com/post/121835>
 
 ## 📈 金融市场与汇率
 
-- 📊 市场行情：标普500 7,430.93（📈 +3.26%） ｜ 纳斯达克 25,187.15（📈 +3.14%） ｜ 恒生指数 22,383.55（📈 +1.71%） ｜ 上证指数 3,553.67（📉 -1.37%） ｜ 现货黄金 3,606.70（📉 -0.02%） ｜ 比特币 BTC 48,308.06（📉 -1.79%）
-- 📊 美元汇率参考：USD/CNY 6.6857 ｜ USD/EUR 0.9347 ｜ USD/HKD 7.8382 ｜ USD/JPY 161.9203
+- 📊 市场行情：标普500 7,418.97（📈 +1.61%） ｜ 纳斯达克 25,090.63（📈 +0.81%） ｜ 恒生指数 22,602.24（📈 +1.74%） ｜ 上证指数 3,562.14（📉 -0.46%） ｜ 现货黄金 3,618.90（📈 +0.32%） ｜ 比特币 BTC 49,155.40（📉 -1.41%）
+- 📊 美元汇率参考：USD/CNY 6.6916 ｜ USD/EUR 0.9364 ｜ USD/HKD 7.8383 ｜ USD/JPY 162.5737
 
-1. **'I'm not a size 10!' - Your rights to return Christmas presents** —— Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.
-   - 链接（BBC Business · 12-28 17:25）<https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss>
-2. **国泰海通宏观首席分析师于博：美联储加息或止于明年3月 ，人民币汇率有望“稳中有升”**
-   - 链接（每日经济新闻 · 12-28 00:19）<https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qTFdveGpOaXgtdExtZHBVNlp0elFZX3lRX0lPbVE3aXY4dXgzdnhRbHEydnlsQVlqNVhqcGV3TERSRHZKVkpKcVlNbHhITEJET1FtTlBIa25pWVctNWNwVWVZVmEyZw?oc=5>
-3. **预计黄金和白银价格在 2027 年都会上涨的原因。**
-   - 链接（Vietnam.vn · 12-28 16:14）<https://news.google.com/rss/articles/CBMihwFBVV95cUxPeklVZjhSODFEaTV3cW9PbV9nQ3ZYdXJmOWEyUTVMUVU4RENDVC0xbms2TnFjcU5VdFdya1NlSjlKbFFNOFFub0pTLWh1MUdROXVuMXJSSzVRYlNVMDd3d2ZpcjhSOVFxeGEwOXFQUFRLcm9wYkd6cEFSVFVnMG5ZQThObFpuaUk?oc=5>
-4. **Did the Stock Market Have a Good Year in 2026? My Answer Might Surprise You.**
-   - 链接（Nasdaq · 12-28 18:50）<https://news.google.com/rss/articles/CBMingFBVV95cUxOSFhRX0l5bjNQUWZUWVE5RTd1el82cFJ2N0R3d183TG16REQwMjY1Q0pWYUZyZzl5bFpOb1pZNFNGanJCcmFQV0FtLWl0ZmxoMm1rbHJaQkFQQkEwWTcyaTNYNF83TjhMUC1Bc0F1SXpXQnJuNERDUlZIOXNseGNjVlRzY09HOXJiaWxoNkczR0RfX2xrSTFweE5UOEJzUQ?oc=5>
-5. **Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front.**
-   - 链接（The Motley Fool · 12-28 17:06）<https://news.google.com/rss/articles/CBMizwFBVV95cUxNSFRJcUpIZk40ZU5rQlJaZm5wZDhrU3VKd1dzUks1a0dGQkQwem5FVmZmUFJOZ084Vk1UNjl1eEVsLWxfREtVcUtaZ1JaOG5tNWJKMUFCVl9PWFVhcEhRb05tREJQTEhtd0F6QzgySTRvUlNpdGFjcmtWNnZHblA4TEZ4V3E1MFcyM2p3ZDl3Uk9Zdm9WcUx5Q041X1dHNDNtT2RhTEJYYTFDa0Q1MXozMElWRWU0MUlsc1FjR0tKbl8tWC0tT1dNRVpHTDcyZk0?oc=5>
-6. **Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year**
-   - 链接（Reuters · 12-28 09:28）<https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5>
+1. **Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services** —— Rail authorities have warned of "severe disruption" on popular routes in northern England and into Scotland.
+   - 链接（BBC Business · 12-28 03:16）<https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss>
+2. **国泰海通宏观首席分析师于博：美联储加息或止于2027年3月，人民币有望“稳中有升”**
+   - 链接（每日经济新闻 · 12-27 22:00）<https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwaUwycmJmdWI1MWdsVFk3eFo2WE1LR1JhZjZhUl93N0NadlFJQ2FwZFZUcXhBZURsVE8tT3dxMFJTbWpoWVh3ZWRDcFlIYk5LUFdlTEZaN2FVYWpRRDlIelhmeXZwQQ?oc=5>
+3. **今日（12月28日）黄金价格：全球金价在一周后下跌40美元/盎司，而SJC黄金价格保持不变。**
+   - 链接（Vietnam.vn · 12-28 10:23）<https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGtOMDJYbWdlTnFPOWFkd3Q0ZDNnNGppNWF3cUFNX3liN1F0ODJneDBiU2xqQkhGdGZaTE1MNGNReV9IZG5ZX1VNWUlrbTlaeUZ6Q1ZHYWItMkRZX1Z5LU13YWV0VDZCRmRmRlg4SmQ5c0NlcElyX0NiSUpWeVRKZVBaODFZck1GaVFEWDFIMEdOc0NHemJTRm9HdDJVY1ZueXdiSUkwdnJnbzlr?oc=5>
+4. **Why Goldman isn’t sweating one of the stock market’s biggest hurdles heading into 2027**
+   - 链接（Business Insider · 12-29 01:53）<https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU1aSG5PbzNmc1RvcEV6UGxwcmN0MnBCeGkxYk50Rzk0ejRBNFJaRUwyUzM5elNpQU10SF84c3Z4YmxfY2tWdTRfaVQ4endqOG1ScE01TVhoZVFuZm5KMUxZMlRRTUhqYkxqbTRvdjhKeGJCRVFkeEhfeFItdVd5Y1RiQ29aQXY3YXpNLWlLU3hWcm03V1UxYnZOZ3NGUWJfRHFKb1lQMA?oc=5>
+5. **FedWatch Advisors Founder Ben Emons Previews Fed Game Plan for 2027**
+   - 链接（Yahoo Finance · 12-29 00:56）<https://news.google.com/rss/articles/CBMiigFBVV95cUxOVGFlYVl2aE8teGRVTlJSdXRIS3dyT0tWaVk4NUhGM3lwUFJiVUVMMlJ1cGwycjdMNjB0NnBXdlFXdFYyNm9TZTNnbDdUdTJLa0xWeE5XelJ4N0Y1S2RocWY0WGY1Sk55QXJMUFZTS3dHVGxpN1pQUmdmVDRKb3MxZ1VGS1h3alRjblE?oc=5>
+6. **Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight**
+   - 链接（Hagadone News Network · 12-28 23:00）<https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX1NmQ09lX1dOWjJTN0dXMFFxcUhkSVVBU2FBUi1yUVhPa0lXNnZxNXlwNDFpWDcwOGVZcU1XcFZTaVBVWWh6ZDM4ZjItMkUxV09fWjJ2aUo3dFdBSDFObXVkMDZJcE83OUItU0xZSHZvaXlUcXFrTXNPLTZzMGluRzVCaDY2OGtmV2ZRNE8yM3VkZ0JiOEtabzU0cWljWGFDaDBpY0V2bzA0MmVIQmJ3SW5MWVhNV0dfOHN0aTFpMXhjNU95dWtIejdHeXdNejZYWW1GRHFwVm5pb2RJdUVZ?oc=5>
 
 ## 🎬 影视、游戏与文化
 
-1. **票房1.66亿元、104场全售罄，《剧院魅影》四十周年上海告别季收官**
-   - 链接（上观 · 12-28 14:05）<https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4YXV5d2lOVWs5WmxRTzhjSmNCdHZEMHFqRklLVmkyc3N6VkZTVEpVOHZNZW1KbVJNM0tKUC1aS3BFcjVLY05YTng1dXFsSTRSQTlJZzdrX0NYZw?oc=5>
-2. **2026年谁拿到了大结果 泛文化领域回顾与展望**
-   - 链接（中华网新闻 · 12-28 15:26）<https://news.google.com/rss/articles/CBMicEFVX3lxTE10VUlLcUNlZml5Y0RNeVZLR0NZOVdtdzB2X2J0RjB2c0lBXzZqMmhnTlcyLTRvUlZBZzNoYjVmQUprQjRFT216c0tnTlVES2g0NHFUVWt1YlVkQm1IWTI1NnFvZlo1eXd3MFV0cjJfN20?oc=5>
-3. **粉丝用AI随便做短片，大厂还砸钱做游改电影，图什么？**
-   - 链接（游戏陀螺 · 12-28 10:10）<https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NWnhEbHZ3d2hWVUlOOHlucXRqYnZrNmg4ZEFkLS1kQXAtcGNvMEV1anpwMEhyR1pFNjZyektjdGY4WWJndlF6MkxBRDNKRWhp?oc=5>
-4. **《复仇者联盟5》次周末北美票房1.18亿美元！跌幅68% 全球累计15.45亿列影史第15**
-   - 链接（中国娱乐网 · 12-28 10:24）<https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tVHgxaFB4b25ORWZGdFJtVnY0SVc5bXYyZGFuRl9pNnVkZWx1RG0yRGZ4emdrWERRcHN3Zl9RV1A5OVpLd2g2T2tqbXJndlpNYU5WQTU5aEk?oc=5>
-5. **一出好戏票房13e都亏？影人真的该好好想想节省成本的事了**
-   - 链接（新浪网 · 12-27 13:47）<https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xOG9PNUw2VERZT3hqc3E2TF9MNVlPZFJBdE9FelByX3RETWhEOFpxenU0cF9FMzlWOVhZWTgzTDNHTFFwWThDdDhTRHlhdGZPMmpuU0VMT0ptTEFBWVFhNy1idw?oc=5>
-6. **传播韩国文化，涵盖K-pop、文化遗产和旅游业等领域。**
-   - 链接（Vietnam.vn · 12-28 01:22）<https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXREY0xGazJaOHdUcU42ZU1Jcnh6a21FeXVpZEFGVHFPbXFleEVQQkpnMGtyLVplV25zNjh0OGwwOU1ROUZQcEt6QTB2c3ViN1phRExnU0VLbFkxcWlqU193RzlDQ3N4cTNMbEd6LXEzS2hhT1JHUy14UVdveFZRTWI2SWFvbHVLWWJodXVn?oc=5>
+1. **票房1.66亿元，40%观众从外地来沪观演，《剧院魅影》上海告别季收官**
+   - 链接（上观 · 12-27 23:26）<https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LZEo5YXBDMlVhU2o4bXE5cFliVWJmdnMwVFBMRHlyQ0dlMjdOQVFFSXRvSnhBQ2tfeWQ3d1ZkMVBzZHZyRXZScG9XSXpJYkZXcWFZVXV6R3JOZw?oc=5>
+2. **#2026跨年档预测票房1.8亿# 据灯塔专业版，2026年跨年档（12月31日）大盘预测票房1.80亿。**
+   - 链接（新浪网 · 12-28 22:29）<https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Jb0lxemgwc2RPa0NsNE5GNXlkYk9kVUhLOFdkblVOU01OVWZnRm1keUpqUWRnaXVIWG1CbEFEaHp3QXd4dXNOZlQ3X0FTcnZXSjNmRW9HMms1d0xPLVY5RVZRYw?oc=5>
+3. **马东石、NewJeans、边佑锡，能否再掀热潮？……2027年演艺圈潜力人物与期待作品[演艺对谈2]**
+   - 链接（매일경제 · 12-29 10:05）<https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LRktCRkxmM0xMTWJQV2ZJZ2VQdnkyZ2xiOXVGendpZ2Y2Z1dOclJNYWxFVTEzcUhDM3pNMXljV3NCc3hPZVltZ1BCVWVZUV9tZi0yYVZ3?oc=5>
+4. **缺乏良心的地摊经营游戏《Is It Organic? Market Stall Sim》登陆Steam**
+   - 链接（게임메카 · 12-29 11:35）<https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EX1JaRzU3dUFRNHpjT3JJNFR6UnRLX2l4ZHBDbTFpaC04Ymp3YllaVjVmTWdscXhHdU01aUVNUjBmcTBuNHpUeWtVak9sdXdlNURGa2VITGhOT3JR?oc=5>
+5. **蔡浩宇的AI游戏都停服了，大模型还要怂恿「红果游戏」？**
+   - 链接（36Kr · 12-28 21:29）<https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zZFBzTUZyMlpHV2tkWVp3alpBWHU4Wmwtdm0zU0hKdDRJX1Fhbm1hMERrODZIT25ZS2FsZlpMcy1jZGUzOFI2TUpfS05xUQ?oc=5>
+6. **《Steam》Valve联手Sumsub简化验证，AI劣质游戏恐更泛滥**
+   - 链接（18183游戏网 · 12-27 23:09）<https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IVEVOclBDNEU2WjVlRVlSdkt3UnRQUFdyajRWSmZ4TlJSMzJQV0dORmJHanR6QVF2U2hidC1CTHBwTnUxTFlXSXJsNkNNa004WjczYzE4ODZJSmM?oc=5>
 
 ## 🌱 健康、职场与生活
 
-1. **Surprise sisters to epic journeys - five remarkable stories we heard this year** —— We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.
-   - 链接（BBC Health · 12-28 18:02）<https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss>
-2. **天寒情暖，爱润医患——太爱肽集团走进雄县第三医院**
-   - 链接（微博 · 12-26 21:01）<https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkhVSk9CMWQ1cVBINk9EaHBhUGduOVZHQ0h0QU1iZ0Q1VV9mTFZzYnRPbDNpeTVYandIaG1tVXBxbjl3TlZoZC1lWjB0b1B5MlZwbDgzcVNDOWlzcktlVVVoWFo5TGt1UXJtNEFHZkZ5amVpSFo5VXd0d25tWUhZRll6YXI?oc=5>
-3. **动物医学院举办礼蓝动保企业沙龙 助力学生提升职场竞争力**
-   - 链接（中国农业大学新闻网 · 12-28 15:28）<https://news.google.com/rss/articles/CBMic0FVX3lxTE9EdmRtWml3alBPcm90VVdPN3pJVm5CYzNsWDEwU2NVTUtvaFlMUWh5b2F2NlpRakZ2QXJ5NVItd3AyaUVKMUczTzZjUW5mZlFKOHlDTGhjZXJ6TWxmTzBiSm5FZlVTUmdGUDB5cU0wZS1Ra2s?oc=5>
-4. **2027年的十个营销趋势**
-   - 链接（36氪 · 12-28 02:59）<https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wWlJzMDlNQ0xUV3Jma01uQTl3RDFhd0lLZ1JzU1lERFkyV0wtNm8zLUx0ODQxUF9HVXdfNzhKcm9iU2VFTVZMVWc3WDdjUQ?oc=5>
-5. **2026广州民办大专发展白皮书：东华职院专业群实证分析**
-   - 链接（衡阳新闻网 · 12-28 13:48）<https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jUmtaU0w4Um92c0o2YkhwTE9nTndpbTl0bll0VkhyRUdDWTlzX3Q4QXJ2dkRpRW1TSkhEYWxpeFN1V2tGdmRyMHJQeGV1NHBMMlNiQnpNWnd6bFIxOEwwUDBGeXc?oc=5>
-6. **[CFIE]中国共产党中国工业经济联合会第六次代表大会在京召开**
-   - 链接（中国医药创新促进会 · 12-27 15:48）<https://news.google.com/rss/articles/CBMiekFVX3lxTE1NUUo4a3ZjMTFDZk5lVFVGeTNRU0hFQ2NMdEZTZl8waFY5MkhVQkVVUDBxdE45bk1kNlFieUhIZHJqZFM5Q3EwUTE4T0FjREVKTnp6X1ZQVU9WcEtGQW5CcXlQbWI5YjdNUjVMMFpBcWtIRllUSlNMLWxR?oc=5>
+1. **Be vigilant for end-of-year heart attack spike, NHS warns** —— NHS warns festive period seems to increase risk - and sets out the signs to look out for.
+   - 链接（BBC Health · 12-29 11:21）<https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss>
+2. **未来五年全球职场大洗牌：料净增8900万个岗位 AI将成关键变量**
+   - 链接（财联社 · 12-28 05:55）<https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yZ3J2am9Na2U0SndpZWJhTUN6RlBGU0UwWDBTbjNLTVAxTUNNR1MxYzN6WTB0VEV3RTYyMmZOYWk1M2NXRjRubg?oc=5>
+3. **混合办公削弱传统师带徒基础，新员工社会化需转向多元关系配置**
+   - 链接（虎嗅网 · 12-29 06:09）<https://news.google.com/rss/articles/CBMiVEFVX3lxTE45SmM5bEl1QkJ5alZxa1FyUnpodmVpVUFjUDhfck1YQTJobGdEY1FiZUdHdGlubTR6cDRFSkZtdnU5MjQxMThTRXBpbXJWcVlvNzNPVw?oc=5>
+4. **详解财政部明年十项重点工作 扩内需、惠民生、化债这么干**
+   - 链接（21财经 · 12-29 07:00）<https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHIzN0k4cTJ5bmVLMWcyeWoyVU5lMGM5RzFaNEVqcWFRc09ROVhDX1ZlZ0VINVR2MlNzV0hxSXFZc3o4b3lka2lEVmlxWE9JVXg5QjR2dm9kT0prRXE1ZHQxR2dIbTZfVElxc05UeWJ0STNPYzJKOS0yTjR2M0I5cDdLYw?oc=5>
+5. **2026健康经济洞察报告丨运动与疗愈并行，休息成为新刚需**
+   - 链接（AgeClub · 12-29 08:35）<https://news.google.com/rss/articles/CBMiV0FVX3lxTE16ZURCbnhITWFiLVpmTHgyV2dFQ1Z6NDF2T1JKWThMYkZFbzhXY204aFBBQ1Etb3l5dnRodGhqXy1OTU9GLUwzWi0wOC0xNGZMS2laN2k4bw?oc=5>
+6. **黑龙江多举措开展流感等呼吸道传染病防控工作**
+   - 链接（黑龙江省人民政府 · 12-28 20:26）<https://news.google.com/rss/articles/CBMibEFVX3lxTE9JMFY1anFVZ2p0WVphQTBtVV9FTWFpMjh0U2FoM01nanpwMGpyYlVTREE5dEVSdy1TVnNELVBXdzYxMHVhZ1dyVXpXQkttVWRTNEI4RDZVeTJSbXNjcU5OT01SZk42LU1SdUN3bg?oc=5>
