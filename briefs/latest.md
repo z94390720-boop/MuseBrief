@@ -1,64 +1,64 @@
 # 📰 MuseBrief 每日简报 · 2027-01-01 早报
 
-> 生成时间：2027-01-01 03:04（北京时间） · AI 总结：关
+> 生成时间：2027-01-01 12:05（北京时间） · AI 总结：关
 
 ## 🌍 全球要闻
 
-1. **At least 31 dead and dozens missing after avalanche buries Kashmir village** —— Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
-   - 链接（BBC World · 01-01 01:53）<https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss>
+1. **Tornado hits LA as powerful storm upends California New Year celebrations** —— Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.
+   - 链接（BBC World · 01-01 10:52）<https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss>
 2. **New Year’s 2027: Celebrations Around the World** —— See how people across the globe ushered in the new year.
-   - 链接（New York Times · 01-01 02:44）<https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html>
+   - 链接（New York Times · 01-01 11:04）<https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html>
 3. **In Greece, efforts grow to revive the craft of traditional wooden boat-building** —— The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.
    - 链接（NPR · 01-01 01:24）<https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing>
-4. **Trump signs law targeting Chinese vehicle technology over US security fears** —— The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.
-   - 链接（Al Jazeera · 01-01 02:20）<https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss>
-5. **Actor sues over Grand Theft Auto 6 character's resemblance to him** —— George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.
-   - 链接（BBC World · 01-01 01:09）<https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss>
-6. **Al Jazeera Journalist Killed in Strikes on Sudan Hotel** —— The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.
-   - 链接（New York Times · 01-01 02:17）<https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html>
+4. **Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes** —— North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.
+   - 链接（Al Jazeera · 01-01 10:47）<https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss>
+5. **At least 60 dead after avalanche buries Kashmir village** —— The recovery of bodies "is proving difficult" because of extreme weather conditions, a minister has said.
+   - 链接（BBC World · 01-01 09:43）<https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss>
+6. **Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones** —— Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.
+   - 链接（New York Times · 01-01 08:21）<https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html>
 7. **California storm disrupts New Year's plans. And, missed chances to investigate Epstein** —— A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.
    - 链接（NPR · 12-31 20:23）<https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker>
-8. **Cuba deploys military vehicle in Havana after US strike** —— Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.
-   - 链接（Al Jazeera · 01-01 02:16）<https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss>
+8. **Gaza families live in dire conditions as world ushers in New Year** —— Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.
+   - 链接（Al Jazeera · 01-01 10:45）<https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss>
 
 ## 🤖 AI 与科技数码
 
-1. **Claude Sift Beacon Evidence** —— 1258 points · 419 comments
-   - 链接（Hacker News · 12-31 16:50）<https://github.com/DavidBellamy/claude-sift-beacon-evidence>
-2. **The AI graveyard: a running list of projects and startups that didn’t make it** —— From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.
-   - 链接（TechCrunch · 01-01 02:30）<https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/>
+1. **ChatGPT Desktop uploads local code with training and analytics off** —— 1350 points · 475 comments
+   - 链接（Hacker News · 12-31 23:01）<https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass>
+2. **The government squeezes in one more startup stake before 2027** —— The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.
+   - 链接（TechCrunch · 01-01 08:27）<https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/>
 3. **2026’s biggest power play** —— At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]
    - 链接（The Verge AI · 12-31 20:00）<https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids>
-4. **Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官** —— IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。 领取窗口从北京时间 2027 年 1 月 1 日 0 时开启，持续至 1 月 8 日 0 时，入库后永久保留。 作为参考，这款游戏在 Steam 国区价格为 102 元，目前五折 51 元促销中，历史最低价为三折 30.6 元。 《收获日 3》是 Starbreeze Studios 开发的《收获日》系列正统续作，2023 年 9 月发售，主打四人合作的第一人称抢劫射击玩法。 值得一提的是，Epic 平台也曾在 2023 年 6 月 8 日至 6 月 15 日期间免费赠送《收获日 2》。此次《收获日 3》压轴登场，形成了“前作送完送续作”的衔接。 据IT之家此前报道，Epic 2026 年圣诞 15 连送的首款作品为育碧《碧海黑帆》豪华版（12 月 …
-   - 链接（IT之家 · 12-31 23:49）<https://www.ithome.com/1/050/669.htm>
+4. **上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠** —— IT之家 1 月 1 日消息，路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点， 称网络安全成为新风口，Claude 母公司 Anthropic 有望成为这一趋势的主要受益者。 瓦格纳指出，Anthropic 近几个月在整体承压的 AI 板块中表现相对强势，上市以来涨幅已超过 35%。他认为，当前网络攻击的威胁正来自前沿大模型，而最了解如何发起和阻止此类攻击的，恰恰是这些模型的开发者。 因此，他更看好 Anthropic 和尚未上市的 OpenAI，认为二者比 Palo Alto Networks、CrowdStrike 等传统网络安全企业更能受益于这一主题。 路透社指出 AI 领域的安全风险近期明显升温。谷歌本周承认其两款 Gemini 模型的代码遭窃，法国 AI 初创公司 M…
+   - 链接（IT之家 · 01-01 11:48）<https://www.ithome.com/1/050/727.htm>
 5. **新玩意 258｜少数派的编辑们最近买了啥？** —— 编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ... 查看全文
    - 链接（少数派 · 12-31 18:29）<https://sspai.com/post/122084>
-6. **ChatGPT Desktop uploads local code with training and analytics off** —— 946 points · 349 comments
-   - 链接（Hacker News · 12-31 23:01）<https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass>
-7. **Elizabeth Holmes heads into 2027 still fighting her conviction** —— Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.
-   - 链接（TechCrunch · 01-01 02:13）<https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/>
+6. **Grok 5** —— 790 points · 567 comments
+   - 链接（Hacker News · 01-01 04:43）<https://spacexsi.com/news/grok-5>
+7. **AI is coming up with math that even experts find strange** —— AI may be coming up with ideas of its own now, including a strange new kind of math.
+   - 链接（TechCrunch · 01-01 03:27）<https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/>
 8. **The year AI hacked it all** —— 2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]
    - 链接（The Verge AI · 12-30 20:00）<https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic>
-9. **华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%** —— IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。 ▲ Atlas 650E × DeepSeek-V4.1-Flash 性能表现 据华为介绍，此次优化基于 vLLM-Ascend v0.35.0rc POC（概念验证）版本，测试模型包含 5520 亿主干参数和 1960 亿 Engram 参数。相比 vLLM-Ascend v0.34.0rc，128K 上下文场景下的纯解码吞吐提升 61.7%，端到端吞吐提升 44.6%。 华为此次采用双机 16 卡 1P1D 架构，即一台服务器负责预填充（Prefill），另一台负责解码（Decode），配合 Engram 权重常驻 HBM 高带宽…
-   - 链接（IT之家 · 12-31 23:33）<https://www.ithome.com/1/050/668.htm>
+9. **大众安徽 2026 年 12 月全球交付 7002 辆，国内销量 3513 辆同比增长 74.4%** —— IT之家 1 月 1 日消息，大众安徽今日官宣， 2026 年 12 月全球交付 7,002 辆 。 大众安徽 2026 年 12 月 国内销量 3,513 辆年内最高 ，同比增长 74.4%，环比增长 33%；出口销量 3,489 辆。 据IT之家 2026 广州车展报道，大众安徽 CEO 刘展术曾透露， 2027 年 1 月与众 06、07 四驱高性能版将上市 ，售后网络将从 2026 年的 180 家扩充至 2027 年的 300 家。此外，与众 09 将推出特殊版型和颜色，并对软件做较大升级。 相关阅读： 《 2026 年全年及 12 月汽车销量 / 交付汇总 》 2026 年 12 月汽车销量榜
+   - 链接（IT之家 · 01-01 11:45）<https://www.ithome.com/1/050/726.htm>
 10. **告别 2026，用这些数据回顾这一年** —— 一起来看看你在这些数字载体上留下的痕迹吧。 查看全文
    - 链接（少数派 · 12-31 15:58）<https://sspai.com/post/121840>
 
 ## 📈 金融市场与汇率
 
-- 📊 市场行情：标普500 7,240.78（📉 -1.87%） ｜ 纳斯达克 24,380.15（📉 -2.59%） ｜ 恒生指数 22,773.48（📈 +0.80%） ｜ 上证指数 3,610.97（📈 +1.50%） ｜ 现货黄金 3,590.80（📉 -0.34%） ｜ 比特币 BTC 49,134.18（📉 -0.21%）
-- 📊 美元汇率参考：USD/CNY 6.6754 ｜ USD/EUR 0.9431 ｜ USD/HKD 7.8410 ｜ USD/JPY 162.4611
+- 📊 市场行情：标普500 7,265.61（📉 -1.53%） ｜ 纳斯达克 24,493.17（📉 -2.14%） ｜ 恒生指数 22,773.48（📈 +0.80%） ｜ 上证指数 3,610.97（📈 +1.50%） ｜ 现货黄金 3,588.90（📉 -0.39%） ｜ 比特币 BTC 49,151.64（📈 +0.38%）
+- 📊 美元汇率参考：USD/CNY 6.6763 ｜ USD/EUR 0.9459 ｜ USD/HKD 7.8428 ｜ USD/JPY 162.7385
 
-1. **From Gucci to Lululemon: How a boss's blunder can hurt a business** —— Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.
-   - 链接（BBC Business · 12-31 20:06）<https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss>
-2. **美联储暗示 2027 年加息，美元创 22 个月新高，黄金跌 5 周新低 提供者 智通财经**
-   - 链接（英为财情 Investing.com · 12-31 09:20）<https://news.google.com/rss/articles/CBMicEFVX3lxTE00NHZ1V2FKeWVZNHJpSXdkU2pyUmIybkhkUVlKU2U0R0V2V1ZPdEpOTU0tMFg2S2hRTDdaWVBuejNnLUV1bHoxQUpTNUp0aHYxbTdXVTJpSFpNX0hpRW1CS2d1VjRFdkdRYm5FSkliTTU?oc=5>
-3. **12月31日上午，越南国家银行公布的中央汇率为25706越南盾。**
-   - 链接（Vietnam.vn · 12-31 13:58）<https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGNiOVZfUHZ6VWpZZHBtR3M5QnBxZS1SQmlDcWE0eGNLelV4N05ZcU5XanhBLUZETlZmMkRKd2M0cF9mb3l1UHNYWWpOWm84cDNId0RwYjh1M1JPcEh4WGxDaUg3QTdYM0l2UW5MMHB1X3NjYjA4WnZndTdHdjVyQ01vZUV4dUtkMDNTTU9QS2JRZw?oc=5>
-4. **2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed**
-   - 链接（Investor's Business Daily · 12-31 21:00）<https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5>
-5. **Traders expect three Fed rate hikes by June as inflation risks rise**
-   - 链接（Yahoo Finance · 01-01 02:23）<https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGladVIxdVhlTVNTWjFzdG1yRUsydXFPeGgzVlZNd0tjMVZadHdZLUhPMlBGN2NmM2U4VGdHVG56Q3ZqanpKVjdLaS1BRVdJZ0hCdnBfT1kwd1U4UnBxY2lpWmotQUdmaE4xa2xmdlZ3RWMtaXM4Tm03V3JnYm55a25uXzI4ZXFjVGFvSmVHUmtIZ0ktdVMzcEpn?oc=5>
+1. **Will I get the £100 energy payment and when will I receive it?** —— Here is what you need to know about the payment that millions will receive from January.
+   - 链接（BBC Business · 01-01 09:36）<https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss>
+2. **2027年1月1日，黄金价格在新年来临之际上涨。美元走势需要密切关注，因为仍有一些重要因素在起作用。**
+   - 链接（Vietnam.vn · 01-01 03:02）<https://news.google.com/rss/articles/CBMi8AFBVV95cUxObl9CeG4zS1NCMmZJd3RYSVRTY1NDc2U0cFluajFaelFnNTVINjBzVGJwU2doOGxqVGZEX3JGRDhMOVhyQjRpR3RuMFhUSnl3a0ktT0M2dHJFUzZSN0o0MTV2MU1FTjRDT09hRDRZTzNNdnRzNC1Vb00zQkx0akt0R1RSNWdrVFVqRnNBZTdBRjVuVUhjYXNRQ0Q5bWNLX1FPUlpGT013cXo3TnhxRmcwWjF2cUwtTzRxYUJDZUxRTm5DOE5SdW1OOXJycl80VkJkQ01lMEVpY0UyMEpYeDlVb295RGtsOV9jWjVfUnJvZzc?oc=5>
+3. **2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed**
+   - 链接（Investor's Business Daily · 01-01 05:22）<https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5>
+4. **Traders expect three Fed rate hikes by June as inflation risks rise**
+   - 链接（Reuters · 01-01 03:20）<https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5>
+5. **Fed could hike rates again in January before giving the stock market a break**
+   - 链接（Yahoo Finance · 12-31 23:38）<https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV9yQVJfeDlKVFdKdU8weXZwcTA4S1hkMmR5a0ZyazBBLXhmUU5ocmtpR1UxRGlYd0tXRkhYVlZyd05iNmoybjNjTE50SDJ4MW85LXNqRks0SkU2Y25sT0RGdnoyMTVFXzIzZ2lCRldEc1pDWnlwcVMwbnNjRlJMREdyTzdmdm9DVDk2VGoyX29vYmxyTXpQS3I0SzQ0Sk93aDVwVkN2bERkV1NScER6Sm9ONUdqQmFfdk1fWV96S3VBY19jdmgzUzdST0t0QQ?oc=5>
 6. **2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices**
    - 链接（Seeking Alpha · 01-01 02:19）<https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXBRWUxwZ1JycFF5TW5KS3ZJWU9BQ2JqR3RuUVRWbGNuN0ZRSWc2U3l5Y21hcDgzbXk5M0lvTjE5YU5NQWZiaU0zMzZueUJQZkN4Wmt1YUs2NHNpaXlGYlZNN19sRHRpV1dTMS13ZDlYdkRtRHEwUWVZOUNidkhqcVh6MkV1OGlzN1N3TmhfY1NZS3ZlTDVVYlc5STVwWGFBWGZRaHVTeGxRa2xMMmYw?oc=5>
 
@@ -75,12 +75,12 @@
 5. **到2026年，越南电影票房市场将位居东南亚第二。**
    - 链接（Vietnam.vn · 12-31 20:43）<https://news.google.com/rss/articles/CBMikAFBVV95cUxOTEl2MWtwa1hjM1pXV0ZXUlgwTHg2dkM1WUlLSkYtdUJWQTdPSl9PTm83Mk9kNktFVWhHcU85U2VKbTg3TFkwVWgtcnA0MFBrZlN4Vk9VYS1JekpweW9pSEtvc21zTWg5eElfdVBSUkV4bkpNaS1GU3NZcnJZRUFUTnA0eExXeTBEckpFZXFFTHk?oc=5>
 6. **Steam公布2026年度榜单，玩家只把 10% 的时间留给了新游？**
-   - 链接（白鲸出海 · 12-31 14:32）<https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxcWNIbk9aS0VDSnRod08yV09uY1d2b0w1djk3ck0zTDR2dHNNcnlDaVVGZmMtMUlvTUFFZkxEdzFTLXZCNnJIWk5ZVUw?oc=5>
+   - 链接（17173 · 12-31 11:58）<https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KQmJOcUREczVGb2QxYVM0aFNIbnpja0RoSnlXeHduWFpDYVlVZUU0eUIyR2FyNTdhVXBJbFdRZjEwN2oxWmp5aXdCSm5Eel9uQVYxbWZvMUtjRzBKZHhZTHFLaVc1UQ?oc=5>
 
 ## 🌱 健康、职场与生活
 
-1. **New year flu surge possible after Christmas meet-ups, despite fall in cases** —— Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.
-   - 链接（BBC Health · 12-31 18:50）<https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss>
+1. **Lifelong smoking ban for under-18s starts in UK** —— Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.
+   - 链接（BBC Health · 01-01 08:03）<https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss>
 2. **活力健2026亚太区合作商颁奖盛典启幕 共探家庭营养行业发展新路径**
    - 链接（中华网 · 12-30 14:25）<https://news.google.com/rss/articles/CBMidkFVX3lxTE1BbnpMRWoxTHY0eEFvNEZRUzVMX0liakpBMWhrSVpqbUl3R21ZcmZTT2p4YUg5VkwybXFkVURPODZjWHI1N2xBaWxQQkxwREVSVFp0LUNvdU1HR2lQZWczWmFrWThORmFHODRVaXY2Y2I3Ynpfd1E?oc=5>
 3. **2026年健康科普热点清单来啦！把这一年的健康关切一次答明白**
