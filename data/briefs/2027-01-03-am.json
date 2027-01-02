@@ -1,0 +1,456 @@
+{
+ "id": "2027-01-03-am",
+ "date": "2027-01-03",
+ "edition": "早报",
+ "generated_at": "2027-01-03T01:34:26+08:00",
+ "generated_local": "2027-01-03 01:34",
+ "ai": false,
+ "highlights": [],
+ "sections": [
+  {
+   "id": "world",
+   "title": "全球要闻",
+   "emoji": "🌍",
+   "overview": "",
+   "facts": [],
+   "items": [
+    {
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "title_zh": "",
+     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2027-01-02T17:18:38+00:00",
+     "published_local": "01-03 01:18",
+     "meta": {}
+    },
+    {
+     "title": "Live Updates: Trump Vows to Keep Up Large-Scale Strikes on Iran, Citing Increased Threats",
+     "title_zh": "",
+     "summary": "The president said the U.S.-Israeli campaign was “aimed at dismantling and demolishing” any Iranian threat, but it was unclear if the new round of fighting could achieve the sweeping objectives he set out.",
+     "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+     "source": "New York Times",
+     "published": "2027-01-02T17:32:58+00:00",
+     "published_local": "01-03 01:32",
+     "meta": {}
+    },
+    {
+     "title": "Trump pushed U.S. oil firms into Venezuela a year ago. What actually happened?",
+     "title_zh": "",
+     "summary": "A year ago, the U.S. captured Venezuela's president and the Trump administration began to push American oil companies to invest more in the country. Now a year later, we look at what has actually happened with Venezuela's oil industry.",
+     "url": "https://www.npr.org/2027/01/02/nx-s1-6088149/trump-pushed-u-s-oil-firms-into-venezuela-a-year-ago-what-actually-happened",
+     "source": "NPR",
+     "published": "2027-01-02T17:00:14+00:00",
+     "published_local": "01-03 01:00",
+     "meta": {}
+    },
+    {
+     "title": "Trump’s strategy for the third phase of the Iran war",
+     "title_zh": "",
+     "summary": "The US president knows he has to finish the job in Iran, and Democrats may find it hard to stop him.",
+     "url": "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2027-01-02T17:28:48+00:00",
+     "published_local": "01-03 01:28",
+     "meta": {}
+    },
+    {
+     "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+     "title_zh": "",
+     "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+     "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "published": "2027-01-02T15:20:32+00:00",
+     "published_local": "01-02 23:20",
+     "meta": {}
+    },
+    {
+     "title": "Iran War Gives Eisenkot a Chance to Draw Contrast With Netanyahu",
+     "title_zh": "",
+     "summary": "Without mentioning his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his approach to Iran and that of Benjamin Netanyahu.",
+     "url": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+     "source": "New York Times",
+     "published": "2027-01-02T17:30:37+00:00",
+     "published_local": "01-03 01:30",
+     "meta": {}
+    },
+    {
+     "title": "Photos: See the aftermath of U.S.-Israel strikes",
+     "title_zh": "",
+     "summary": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.",
+     "url": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+     "source": "NPR",
+     "published": "2027-01-02T15:07:59+00:00",
+     "published_local": "01-02 23:07",
+     "meta": {}
+    },
+    {
+     "title": "White House dismisses claims Cuba poses a ‘small’ threat to US",
+     "title_zh": "",
+     "summary": "White House spokesperson Mike Waltz said President Donald Trump acted against Cuba due to ‘drone and maritime threats’.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/white-house-dismisses-claims-cuba-poses-a-small-threat-to-us?traffic_source=rss",
+     "source": "Al Jazeera",
+     "published": "2027-01-02T17:24:46+00:00",
+     "published_local": "01-03 01:24",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "AI 与科技数码",
+   "emoji": "🤖",
+   "overview": "",
+   "facts": [],
+   "items": [
+    {
+     "title": "TRELLIS.3",
+     "title_zh": "",
+     "summary": "870 points · 276 comments",
+     "url": "https://microsoft.github.io/TRELLIS.3/",
+     "source": "Hacker News",
+     "published": "2027-01-01T17:06:58+00:00",
+     "published_local": "01-02 01:06",
+     "meta": {
+      "discussion": "https://news.ycombinator.com/item?id=51148915"
+     }
+    },
+    {
+     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+     "title_zh": "",
+     "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "source": "TechCrunch",
+     "published": "2026-12-31T18:30:00+00:00",
+     "published_local": "01-01 02:30",
+     "meta": {}
+    },
+    {
+     "title": "Meet the new tech laws of 2027",
+     "title_zh": "",
+     "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+     "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "source": "The Verge AI",
+     "published": "2027-01-01T13:00:00+00:00",
+     "published_local": "01-01 21:00",
+     "meta": {}
+    },
+    {
+     "title": "科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学",
+     "title_zh": "",
+     "summary": "IT之家 1 月 2 日消息，据《纽约时报》当地时间 2026 年 12 月 31 日报道，OpenAI 在 2026 年秋季改变了其 AI 智能体的科研方式。在 9 月宣布“解决”纳维-斯托克斯千禧年难题之后，研究人员不再给 AI 智能体指定具体的数学或计算机科学难题，而是让其在不同领域自主“漫游”、自由探索、自行寻找取得突破的机会。 长期以来，学术界一直在争论 AI 究竟能否产生自己的想法。2026 年 1 月，著名数学家陶哲轩曾将当时先进 AI 模型的数学能力比作“一名非常聪明的学生，为了考试把所有东西都背了下来，却没有深入理解其中的概念”。 如今，一些长期持怀疑态度的学者已经改变了看法，其中就包括长期研究黎曼猜想的牛津大学数论学家詹姆斯・梅纳德（James Maynard）。 据《纽约时报》，Anthropic 的一名研究人员率先宣布借助该公司的 AI 技术证明了黎曼猜想，随后 OpenAI 又独立给出了一套截然不同的证…",
+     "url": "https://www.ithome.com/1/051/009.htm",
+     "source": "IT之家",
+     "published": "2027-01-02T15:54:00+00:00",
+     "published_local": "01-02 23:54",
+     "meta": {}
+    },
+    {
+     "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+     "title_zh": "",
+     "summary": "怎么让两块不同的屏幕在日常调节时，观感始终同步？ 查看全文",
+     "url": "https://sspai.com/post/121503",
+     "source": "少数派",
+     "published": "2027-01-02T03:02:27+00:00",
+     "published_local": "01-02 11:02",
+     "meta": {}
+    },
+    {
+     "title": "Stewart Brand has died",
+     "title_zh": "",
+     "summary": "820 points · 151 comments",
+     "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+     "source": "Hacker News",
+     "published": "2027-01-02T02:42:33+00:00",
+     "published_local": "01-02 10:42",
+     "meta": {
+      "discussion": "https://news.ycombinator.com/item?id=51155532"
+     }
+    },
+    {
+     "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+     "title_zh": "",
+     "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+     "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+     "source": "TechCrunch",
+     "published": "2026-12-31T18:13:23+00:00",
+     "published_local": "01-01 02:13",
+     "meta": {}
+    },
+    {
+     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+     "title_zh": "",
+     "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+     "source": "The Verge AI",
+     "published": "2026-12-30T11:00:48+00:00",
+     "published_local": "12-30 19:00",
+     "meta": {}
+    },
+    {
+     "title": "只是想改个耳机设置都做不到：雷蛇用户吐槽 Win11 雷云吃掉约 17GB 内存、一度卡死、体验极差",
+     "title_zh": "",
+     "summary": "IT之家 1 月 2 日消息，据 Wccftech，雷蛇用户 BHendo2K 今日在 Reddit 发帖吐槽，称其本来只是想修改一项耳机设置，结果雷云 4 直接卡死，相关后台进程占用了约 15～20GB 内存，到最后也没能成功修改设置。 如图所示，这台 Win11 电脑的系统内存总占用率当时达 91%，仅 RazerAppEngine 就有 20 个进程同时运行，合计占用 17520.8MB 内存，CPU 占用率为 14.3%。 IT之家注意到，其中三个进程的内存占用量分别达到 4244MB、4051.1MB 和 3717.9MB，仅这三个进程便消耗了约 11.7GB 内存，另外还有多个进程各自占用超过 1GB 内存。 该用户表示，自己从未见过如此多 Bug、如此不稳定的软件，并调侃道：“尝试修改一项耳机设置，感觉就像在拆炸弹。你得祈祷它能正常工作，还不能多看它几眼。” 他透露，自己先后购买过三款雷蛇耳机，但没有一款让人省心，…",
+     "url": "https://www.ithome.com/1/051/008.htm",
+     "source": "IT之家",
+     "published": "2027-01-02T15:38:25+00:00",
+     "published_local": "01-02 23:38",
+     "meta": {}
+    },
+    {
+     "title": "Ask HN: What tools are you using to avoid AI lock in?",
+     "title_zh": "",
+     "summary": "704 points · 627 comments",
+     "url": "https://news.ycombinator.com/item?id=51147014",
+     "source": "Hacker News",
+     "published": "2027-01-01T14:12:19+00:00",
+     "published_local": "01-01 22:12",
+     "meta": {
+      "discussion": "https://news.ycombinator.com/item?id=51147014"
+     }
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "title": "金融市场与汇率",
+   "emoji": "📈",
+   "overview": "",
+   "facts": [
+    "市场行情：标普500 7,265.61（📉 -1.53%） ｜ 纳斯达克 24,493.17（📉 -2.14%） ｜ 恒生指数 22,773.48（📈 +0.80%） ｜ 上证指数 3,610.97（📈 +1.50%） ｜ 现货黄金 3,588.90（📉 -0.39%） ｜ 比特币 BTC 46,951.48（📉 -2.25%）",
+    "美元汇率参考：USD/CNY 6.6795 ｜ USD/EUR 0.9468 ｜ USD/HKD 7.8417 ｜ USD/JPY 162.8107"
+   ],
+   "items": [
+    {
+     "title": "Surge in heating oil prices after strikes on Iran",
+     "title_zh": "",
+     "summary": "Some suppliers have been quoting around £330 for 300 litres, which had an average price of £275 on New Year's Eve.",
+     "url": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published": "2027-01-02T14:39:18+00:00",
+     "published_local": "01-02 22:39",
+     "meta": {}
+    },
+    {
+     "title": "截至2027年1月3日，黄金价格处于低迷状态，黄金和白银失去了光泽，但它们会在2027年再次闪耀吗？",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQWZ6QVBDX0VFenA3ZVZQUXNlVzgwUFB4T3dzajVBbFBlLXRnRjZhVGVDcTBDVkNxSktITnl6TlRsU3dQUkdhU1U5WkV3SXRINHRnaHFMcUlGdHJZcElSUmNhZVgtSWVGR2paemhOQXBJYl84Y1d5YVBRcGdXcXFJTU41QzR3ZFZIcjh6RFJ2ZWY3bFhCRFJNRDFBdHFLb3JqT3Y2U3lmdVVWWW9hN0ZLVUxFUngwNGFYMlE?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2027-01-02T15:45:51+00:00",
+     "published_local": "01-02 23:45",
+     "meta": {
+      "query": "宏观经济 美联储 汇率 黄金"
+     }
+    },
+    {
+     "title": "President Donald Trump Just Called the Federal Reserve \"Our Country's Most Dangerous Enemy\" -- but He's Completely Missed the Mark on Inflation",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMWtLTUhuLVNzOWxpWEgya2VON1BUcEhldVYtXzlyYjZpdDNIRDVkRV9EY2stNXVxSE9uZE1ZUjlXMjlpTmNPTTFZdThrWXVwaVg4dVV4R3dNVmtwN2xFRGc4Y3JoeW4wTU5PV3hoOXVYXzdPbTFISFhqMy1abko3RGdlclpzdmVBMDE1Mi1ua1JmTVlWc21zUUNHLTY5RTg4?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2027-01-02T14:26:01+00:00",
+     "published_local": "01-02 22:26",
+     "meta": {
+      "query": "stock market Federal Reserve inflation"
+     }
+    },
+    {
+     "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDdJOE0wdGVfTXpTUnR1OVRZMnRMaElZLUVMUW1SajNiYk1wV1J3Mm5XcUJIeWNHWWdvRE5ZR3B5VlpydXg4WXVXU3ZlTWZCYUNURFVMZE5ocDR6ZmlOOG93NVExVVNGNWVPNHl3ZDVRaFRHbXJqYUM1NDRqR2FidGJ5MFlJaUZ4RWowTHA0TjVjUENZOWlpX2NMTTlLMHhwR2xxdGRaOXFCY0pnSFZ5VmZHN3jSAboBQVVfeXFMTV9YTzk0SVlLYXhDRmE3M1B2VFQ2RG9rS2pIXzNtdUdaTmVEMXNON3JEYVpPT3ExbUNsSllsc3drdVBxWEp0Wm9SSE16eVY3ZkpuSkd4VkI0UzRhTHVFWkpmWmhWTkVEdUJBT0hPdElGaWpyeTk0ZFFVTU80THBJMDl2NTd2cmhZenpteFJzVWFkNnBTLUV3eno1N3FLV2NjMnVLaFRhWExxOVFGOTV6UFBEMlNfQ01wc0J3?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "published": "2027-01-01T15:41:50+00:00",
+     "published_local": "01-01 23:41",
+     "meta": {
+      "query": "stock market Federal Reserve inflation"
+     }
+    },
+    {
+     "title": "A New Inflation Report Portends Disaster for President Donald Trump's Economy and the AI-Driven Bull Market in 2027",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQVE9yWUFwdTZHR1JqZDNkVUVHX2kweWVOVWotZlc2WXEtekp4cXJLY3VkZWl2eWdhNGYxc1pjWllPUVozbmpONFV1N1lTS0xsTjZlRFExa3ZTb0YzdkxxT2FKSGE3SFk5RW5HbTZGWUxHX2ZRU1BKSW5Sdjd3SmVnOUlkd2xxZ09vTHZTSm94RGF6cHpRNFJvZno4MjFVUEZfLW5aU0ZXMW5Ka1FRWnFqcHh1R0p5MURIS2xRODMyZjFVTlNBTVlyc2Q0QmNIMUpNdy1HMUV0dy03Sm1Ya3hXbnZJcm5nWFEzTnpXVlYtazhoLXl3VGxWTW9CelZFQmFFcnNESnlhUjVOZDlJanl4Qk5SOEhLRHVyNHZ5ODd3ZDFBaFgxWHc?oc=5",
+     "source": "The Globe and Mail",
+     "published": "2027-01-02T11:50:21+00:00",
+     "published_local": "01-02 19:50",
+     "meta": {
+      "query": "stock market Federal Reserve inflation"
+     }
+    },
+    {
+     "title": "A 6,000-job drop caught markets off guard in November. Now jobs data and Fed rate hikes could test stocks in 2027",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WNG1BMGZOSG5mMWJqcGw4RlY2dURQcHBCNW52ckJrcmxpWjA1eFJFNWg4dV81Q1pURVFnVW9SN212WUtyUWN2N3pRRXMwNzlKNVJlX1R3SEZwbHVIRUZWREJMSUpLQUlMR19kR2tENy1WSy1OQ0dtSWJUaw?oc=5",
+     "source": "MoneyWise.com",
+     "published": "2027-01-02T12:08:45+00:00",
+     "published_local": "01-02 20:08",
+     "meta": {
+      "query": "stock market Federal Reserve inflation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "title": "影视、游戏与文化",
+   "emoji": "🎬",
+   "overview": "",
+   "facts": [],
+   "items": [
+    {
+     "title": "2027元旦档票房破3亿！“电影+”解锁跨年新玩法",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yVkV5R0dVLVNUbjZlY2d2Y0JySGUtUm5Wa0V6MGZwck9NYkkxbnNuUWdXckJFNmNndnMyS0xaX2lGcVo3MVExbkE2aGUtZ1FfZ2Q2Y2tKNnBzM215VVJvdw?oc=5",
+     "source": "四川在线",
+     "published": "2027-01-02T09:05:50+00:00",
+     "published_local": "01-02 17:05",
+     "meta": {
+      "query": "电影 剧集 票房 音乐"
+     }
+    },
+    {
+     "title": "元旦档票房破4 亿，观众最愿意为哪三部电影买单？|无名之辈：意义非凡|灯塔专业版",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hLXBzXy1FSDRIbThXMm92ZTBtWjI2cWZtbnR5ZHZuVjJnNmxRM2RMUmU3Y25pelJtaVVwaHIxanVzN3NSWGJjUHBFdERnRzFWRlA1amNtV2E3VXktMC0tRm5IZw?oc=5",
+     "source": "新浪网",
+     "published": "2027-01-02T05:54:00+00:00",
+     "published_local": "01-02 13:54",
+     "meta": {
+      "query": "电影 剧集 票房 音乐"
+     }
+    },
+    {
+     "title": "2026娱乐风云 神回顾（下篇）",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ3N1Yi1HcW1JZk5JeHBVckFyS1hvOGhNdGJXWjNCSGd1S3BWLVQwTlNkRk8yZVZ3WE5OYk1ISU54dnYySjRGMklqaDNHb0U2aVpiRHl4RHc4WEZDZVlCWkNfWVhWZ2daQS03dkJsQzZPQkxvaHh6Tm51MXBMMnBaa2hwQWJxbmh2QVFQaFB3bWlCWDV4UHBDbmJGUTlLaWhxTFIwM0ZsVU9keXE0UjlzQnl2am1ZM0xudHpzazBZVjJpZm43MHc0cDJLMmZ0eGJseGZkOFN2bnBoZw?oc=5",
+     "source": "光华日报",
+     "published": "2027-01-02T12:04:21+00:00",
+     "published_local": "01-02 20:04",
+     "meta": {
+      "query": "电影 剧集 票房 音乐"
+     }
+    },
+    {
+     "title": "Steam平台2026年上架3.6万款新游创新高，44.4%标注使用生成式AI",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Ccm51WDhvVTJHamZvTDlRT2lFdElCcXc5V0Z5SzExdi0xWXdicTRYUXV4TDMxVGlNQzJndkF5Ym5teVdzYVRRY1VuRHk?oc=5",
+     "source": "凤凰网科技",
+     "published": "2027-01-02T13:22:10+00:00",
+     "published_local": "01-02 21:22",
+     "meta": {
+      "query": "新游 发售 Steam 游戏"
+     }
+    },
+    {
+     "title": "免费AI工具DeckTuner上线 自动调优Steam Deck画质",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wQndEZ1dXOUVielR1alU2cjFlUXF2TktSYzEzT0J5MlZ4ZGxEV2JVeHFvRlBCcTBWcVk3X2toc3BoZmhxMTdOVGM5ZGs?oc=5",
+     "source": "www.itsdw.cn",
+     "published": "2027-01-02T16:19:44+00:00",
+     "published_local": "01-03 00:19",
+     "meta": {
+      "query": "新游 发售 Steam 游戏"
+     }
+    },
+    {
+     "title": "公开购买长期闲置的MMORPG账号获取收益的游戏",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IWHgwTC1zN1JrdWh2QkZHR3VVMDFrSGFoNllZU00xSkMxQzdxUmc2cGpvTDFvMHplbS1DbnBYN1E5d3ZKZjdTZGFrLVJVTzdySkVVdlZTX0lKYmk3?oc=5",
+     "source": "게임메카",
+     "published": "2027-01-01T12:00:58+00:00",
+     "published_local": "01-01 20:00",
+     "meta": {
+      "query": "新游 发售 Steam 游戏"
+     }
+    }
+   ]
+  },
+  {
+   "id": "life",
+   "title": "健康、职场与生活",
+   "emoji": "🌱",
+   "overview": "",
+   "facts": [],
+   "items": [
+    {
+     "title": "Charity gives advice on loneliness over new year",
+     "title_zh": "",
+     "summary": "Islanders are urged to look out for lonely people and respect their boundaries.",
+     "url": "https://www.bbc.co.uk/news/articles/cxp88v2vv229o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Health",
+     "published": "2027-01-02T07:27:09+00:00",
+     "published_local": "01-02 15:27",
+     "meta": {}
+    },
+    {
+     "title": "AI时代程序员转型趋势报告：不再死守写代码，有新岗位的平均年薪可达45.6万元",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44VnpFR185VkVncklKWWRsdFpiWGZHTDgtQTJ2alZvdnNPanBEMVY3SzhiN2FmckVtSlFydDZKTVJxU01QOHJUZWpFMFYzbEg3NjhF?oc=5",
+     "source": "搜狐网",
+     "published": "2027-01-01T08:00:00+00:00",
+     "published_local": "01-01 16:00",
+     "meta": {
+      "query": "职场 就业 趋势 报告"
+     }
+    },
+    {
+     "title": "阿尔茨海默病者逐渐增多？医生提醒：50岁后，尽量改掉4个坏习惯",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iazFvUjFHSGVXa3JyVzdHWHJSMmZHOEduRzNQWjZ6dkgzWjBZVDREWUViOVpkdUNXd3MtQ0FjRDlZbE8wM1lOS3VMUkZXODBDRDJGMGR3?oc=5",
+     "source": "QQ News",
+     "published": "2027-01-01T06:50:00+00:00",
+     "published_local": "01-01 14:50",
+     "meta": {
+      "query": "健康 科普 睡眠 营养"
+     }
+    },
+    {
+     "title": "微软高管谈AI转型：不适应新工作方式的员工可以另谋出路- Microsoft 微软",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LNkZNMUJDT0FRTDctRDZVemZFUU5WQkZDa1hraVRNVDJsTW1iajJ0T09GVTg5TEh5Slg4U1ZnUkFqenZiR0VfRnJrN0gyY2xhSUZBODFhVDItRXpZenFrRA?oc=5",
+     "source": "cnBeta.COM",
+     "published": "2027-01-02T07:34:00+00:00",
+     "published_local": "01-02 15:34",
+     "meta": {
+      "query": "职场 就业 趋势 报告"
+     }
+    },
+    {
+     "title": "Competing in Miss Universe was 'life-changing'",
+     "title_zh": "",
+     "summary": "Angela Aumonier, who represents Great Britain, says the experience has given her a stronger voice.",
+     "url": "https://www.bbc.co.uk/news/articles/cmvgg80nzdwyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Health",
+     "published": "2027-01-01T07:42:39+00:00",
+     "published_local": "01-01 15:42",
+     "meta": {}
+    },
+    {
+     "title": "浙江杭州：家校医社同心护航成长儿童健康公益义诊启动",
+     "title_zh": "",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPTVI0WHhMRWhOR0RCWTBjZnhfZ0ZZeHFaZDNGZDNDYzZvMXFtRVN4ZXk0bmhUNVJFYXNwWVlxM2NYdWxxVElXVFczbHM1Zjc2ZTh0UXBn?oc=5",
+     "source": "搜狐网",
+     "published": "2027-01-01T04:53:59+00:00",
+     "published_local": "01-01 12:53",
+     "meta": {
+      "query": "健康 科普 睡眠 营养"
+     }
+    }
+   ]
+  }
+ ],
+ "errors": []
+}
